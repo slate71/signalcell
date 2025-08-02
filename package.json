@@ -1,0 +1,14 @@
+{
+  "name": "signalcell-ingest",
+  "private": true,
+  "scripts": {
+    "start": "bun run github-ingest.ts",
+    "dev": "bun --watch github-ingest.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
