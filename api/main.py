@@ -3,6 +3,9 @@ from pydantic import BaseModel
 from typing import Any, Dict
 import logging
 
+# Configure logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
 app = FastAPI(title="SignalCell API", version="0.1.0")
 
 class GitHubEvent(BaseModel):

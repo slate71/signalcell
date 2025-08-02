@@ -111,12 +111,22 @@ class GitHubIngestWorker {
 
   async forwardEvent(event: FilteredEvent): Promise<void> {
     try {
+      const apiPayload = {
+        event_type: event.type,
+        payload: {
+          repo: event.repo,
+          actor: event.actor,
+          message: event.message
+        },
+        timestamp: event.created_at
+      };
+
       const response = await fetch(this.apiEndpoint, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
         },
-        body: JSON.stringify(event)
+        body: JSON.stringify(apiPayload)
       });
 
       if (response.ok) {
