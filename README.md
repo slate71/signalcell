@@ -1,4 +1,4 @@
-# signalcell-ingest
+# signalcell
 
 To install dependencies:
 

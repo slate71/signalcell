@@ -1,5 +1,5 @@
 {
-  "name": "signalcell-ingest",
+  "name": "signalcell",
   "private": true,
   "scripts": {
     "start": "bun run github-ingest.ts",
