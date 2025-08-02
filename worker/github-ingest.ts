@@ -35,7 +35,7 @@ class GitHubIngestWorker {
   private readonly apiEndpoint: string;
   private readonly relevantEventTypes = new Set(['PushEvent', 'PullRequestEvent', 'IssuesEvent']);
 
-  constructor(githubToken: string, apiEndpoint: string = 'http://localhost:3000/api/interpret') {
+  constructor(githubToken: string, apiEndpoint: string = 'http://localhost:8000/api/interpret') {
     this.githubToken = githubToken;
     this.apiEndpoint = apiEndpoint;
   }
